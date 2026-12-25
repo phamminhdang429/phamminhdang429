@@ -9,7 +9,7 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monosp
 
 <rect width="497" height="176" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
 <style>.val{transform-box:fill-box;transform-origin:left;animation:valIn .7s cubic-bezier(.2,.8,.2,1) both}.rule{transform-box:fill-box;transform-origin:left;animation:grow .8s .18s cubic-bezier(.2,.8,.2,1) both}@keyframes valIn{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
-<text x="28" y="41" font-size="19" font-weight="400" fill="#1E0B0C"><tspan fill="#7A5E5A">$ </tspan><tspan fill="#1E0B0C" font-weight="700">gh repo list --json stargazerCount</tspan></text>
+<text x="28" y="41" font-size="17.6" font-weight="400" fill="#1E0B0C"><tspan fill="#7A5E5A">$ </tspan><tspan fill="#1E0B0C" font-weight="700">gh repo list --json stargazerCount</tspan></text>
 <text x="28" y="112" font-size="54" font-weight="700" fill="#1E0B0C" class="val">1</text>
 <text x="28" y="142" font-size="15.5" font-weight="400" fill="#1E0B0C" opacity="0.88">stars earned</text>
 <text x="469" y="142" font-size="11.5" font-weight="400" fill="#7A5E5A" text-anchor="end">across 2 public repos</text>

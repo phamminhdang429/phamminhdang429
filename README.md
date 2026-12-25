@@ -69,5 +69,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
   <img src="profile/cards/footer-light.svg" alt="Contact links" width="100%">
 </picture>
-
-<sub><a href="https://github.com/phamminhdang429">GitHub</a> · <a href="https://www.instagram.com/mdawgn_/">Instagram</a> · <a href="https://www.threads.com/@phamminhdang429">Threads</a> · <a href="mailto:phamminhdang429@gmail.com">Email</a></sub>
