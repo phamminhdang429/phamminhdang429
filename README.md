@@ -15,16 +15,16 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=60d0f745">
-  <img src="profile/cards/languages-light.svg?v=60d0f745" alt="Language breakdown" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=743824cd">
+  <img src="profile/cards/languages-light.svg?v=743824cd" alt="Language breakdown" width="100%">
 </picture>
 
 <table>
   <tr>
     <td width="50%">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-commits-dark.svg?v=fc25b9b4">
-  <img src="profile/cards/stat-commits-light.svg?v=fc25b9b4" alt="Contribution stat" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-commits-dark.svg?v=9d442251">
+  <img src="profile/cards/stat-commits-light.svg?v=9d442251" alt="Contribution stat" width="100%">
 </picture>
     </td>
     <td width="50%">
@@ -55,8 +55,8 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievements-dark.svg?v=7c146e61">
-  <img src="profile/cards/achievements-light.svg?v=7c146e61" alt="Achievements" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievements-dark.svg?v=d093dade">
+  <img src="profile/cards/achievements-light.svg?v=d093dade" alt="Achievements" width="100%">
 </picture>
 
 <picture>
