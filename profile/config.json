@@ -1,0 +1,76 @@
+{
+  "username": "phamminhdang429",
+  "name": "Pham Minh Dang",
+  "headerName": "DANG",
+  "role": "Student developer turning Vietnamese images into speech with local AI",
+  "location": "Vietnam",
+  "photo": "profile/avatar.jpg",
+  "photoCrop": { "left": 140, "top": 10, "size": 230 },
+  "about": [
+    {
+      "message": "build: VoxLens — photos of Vietnamese text into speech",
+      "date": "today"
+    },
+    {
+      "message": "learn: Android APKs, ONNX Runtime and cleaner architecture",
+      "date": "this week"
+    },
+    {
+      "message": "ship: offline OCR + neural TTS for web and Android",
+      "date": "last month"
+    },
+    {
+      "message": "init: joined GitHub",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "simple:siJavascript" },
+    { "name": "Python", "icon": "simple:siPython" },
+    { "name": "Java", "icon": "custom:java" },
+    { "name": "Node.js", "icon": "simple:siNodedotjs" },
+    { "name": "HTML5", "icon": "simple:siHtml5" },
+    { "name": "CSS", "icon": "simple:siCss" },
+    { "name": "Android", "icon": "simple:siAndroid" },
+    { "name": "ONNX", "icon": "simple:siOnnx" },
+    { "name": "PyTorch", "icon": "simple:siPytorch" },
+    { "name": "FFmpeg", "icon": "simple:siFfmpeg" },
+    { "name": "Git", "icon": "simple:siGit" },
+    { "name": "GitHub", "icon": "simple:siGithub" },
+    { "name": "Linux", "icon": "simple:siLinux" },
+    { "name": "Bash", "icon": "simple:siGnubash" },
+    { "name": "Windows", "icon": "custom:windows" },
+    { "name": "OCR", "icon": "custom:ocr" }
+  ],
+  "projects": [
+    {
+      "name": "vox-lens",
+      "url": "https://github.com/phamminhdang429/vox-lens",
+      "description": "Turn photos of Vietnamese text into natural speech with local OCR and neural TTS — on web and Android, offline-capable.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "Python", "Android", "OCR"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "simple:siGithub",
+      "url": "https://github.com/phamminhdang429"
+    },
+    {
+      "label": "Instagram",
+      "icon": "simple:siInstagram",
+      "url": "https://www.instagram.com/mdawgn_/"
+    },
+    {
+      "label": "Threads",
+      "icon": "simple:siThreads",
+      "url": "https://www.threads.com/@phamminhdang429"
+    },
+    {
+      "label": "Email",
+      "icon": "custom:email",
+      "url": "mailto:phamminhdang429@gmail.com"
+    }
+  ]
+}
