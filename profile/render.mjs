@@ -2,6 +2,7 @@
 // Renders the GitHub profile README as self-contained animated SVG cards.
 // Every card is generated twice (light + dark) and written to profile/cards/.
 import fs from 'node:fs/promises'
+import crypto from 'node:crypto'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
@@ -646,11 +647,13 @@ addCard('achievements', (t) => achievementCard(t, buildAchievements()))
 for (const p of buildProjects()) addCard(`project-${p.repo.replace(/[^a-zA-Z0-9_-]/g, '-').toLowerCase()}`, (t) => projectCard(t, p))
 addCard('footer', (t) => footerCard(t, config.links || []))
 
+const versions = new Map()
 for (const { name, builder } of rendered) {
   for (const themeName of ['light', 'dark']) {
     const t = THEMES[themeName]
     const svg = await builder(t)
     await fs.writeFile(path.join(cardsDir, `${name}-${themeName}.svg`), svg)
+    if (themeName === 'light') versions.set(name, crypto.createHash('sha1').update(svg).digest('hex').slice(0, 8))
   }
   usedStyles.set(name, true)
   console.log(`rendered ${name} (${THEMES.light.name} + ${THEMES.dark.name})`)
@@ -670,7 +673,8 @@ for (const file of await fs.readdir(cardsDir)) {
 // README
 // ---------------------------------------------------------------------------
 function picture(name, alt, width = '100%') {
-  return `<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">\n  <img src="profile/cards/${name}-light.svg" alt="${escAttr(alt)}" width="${width}">\n</picture>`
+  const v = versions.get(name) ? `?v=${versions.get(name)}` : ''
+  return `<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg${v}">\n  <img src="profile/cards/${name}-light.svg${v}" alt="${escAttr(alt)}" width="${width}">\n</picture>`
 }
 const pairs = []
 const statNames = buildStatCards(THEMES.light).map((c) => `stat-${c.key}`)
