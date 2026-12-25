@@ -23,8 +23,8 @@
   <tr>
     <td width="50%">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-commits-dark.svg?v=9d442251">
-  <img src="profile/cards/stat-commits-light.svg?v=9d442251" alt="Contribution stat" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-commits-dark.svg?v=cef0ff80">
+  <img src="profile/cards/stat-commits-light.svg?v=cef0ff80" alt="Contribution stat" width="100%">
 </picture>
     </td>
     <td width="50%">
@@ -55,8 +55,8 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievements-dark.svg?v=d093dade">
-  <img src="profile/cards/achievements-light.svg?v=d093dade" alt="Achievements" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievements-dark.svg?v=40472654">
+  <img src="profile/cards/achievements-light.svg?v=40472654" alt="Achievements" width="100%">
 </picture>
 
 <picture>
