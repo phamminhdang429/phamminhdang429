@@ -15,22 +15,22 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=743824cd">
-  <img src="profile/cards/languages-light.svg?v=743824cd" alt="Language breakdown" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=028522f6">
+  <img src="profile/cards/languages-light.svg?v=028522f6" alt="Language breakdown" width="100%">
 </picture>
 
 <table>
   <tr>
     <td width="50%">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-commits-dark.svg?v=cef0ff80">
-  <img src="profile/cards/stat-commits-light.svg?v=cef0ff80" alt="Contribution stat" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-commits-dark.svg?v=c5bf4fc9">
+  <img src="profile/cards/stat-commits-light.svg?v=c5bf4fc9" alt="Contribution stat" width="100%">
 </picture>
     </td>
     <td width="50%">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-stars-dark.svg?v=fc81c50d">
-  <img src="profile/cards/stat-stars-light.svg?v=fc81c50d" alt="Contribution stat" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-stars-dark.svg?v=0c582660">
+  <img src="profile/cards/stat-stars-light.svg?v=0c582660" alt="Contribution stat" width="100%">
 </picture>
     </td>
   </tr>
@@ -40,8 +40,8 @@
   <tr>
     <td width="50%">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-repos-dark.svg?v=9c248297">
-  <img src="profile/cards/stat-repos-light.svg?v=9c248297" alt="Contribution stat" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stat-repos-dark.svg?v=5df8623c">
+  <img src="profile/cards/stat-repos-light.svg?v=5df8623c" alt="Contribution stat" width="100%">
 </picture>
     </td>
     <td width="50%">
@@ -55,8 +55,8 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievements-dark.svg?v=40472654">
-  <img src="profile/cards/achievements-light.svg?v=40472654" alt="Achievements" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievements-dark.svg?v=5718400e">
+  <img src="profile/cards/achievements-light.svg?v=5718400e" alt="Achievements" width="100%">
 </picture>
 
 <picture>
